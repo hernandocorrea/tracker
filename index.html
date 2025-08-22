@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-layout">
+        <div class="container">
+        <h1 id="todo-list-title">To-Do List</h1>
+        <div class="progress-bar-container">
+            <div class="progress-bar-fill" id="progress-bar-fill"></div>
+            <div class="progress-bar-text" id="progress-bar-text"></div>
+        </div>
+        <div class="input-container">
+            <input type="text" id="new-task" placeholder="Add a new task...">
+        </div>
+        <ul id="task-list"></ul>
+        </div>
+        <div class="right-sidebar">
+            <h2>High Priority Sub-tasks</h2>
+            <ul id="high-priority-list"></ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
